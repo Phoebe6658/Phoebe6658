@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a4f,100:59bbe5&height=220&section=header&text=STEP1NE&fontSize=80&fontColor=59bbe5&fontAlignY=35&desc=%E7%8D%B5%E6%89%8D%E5%A5%BD%E9%81%B8%E6%93%87%20%E6%B1%82%E8%81%B7%E5%A5%BD%E5%A4%A5%E4%BC%B4&descSize=20&descColor=8b949e&descAlignY=55&animation=fadeIn" />
 
 <!-- TYPING EFFECT -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=59BBE5&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%8E%AF+%E7%8D%B9%E9%A0%AD%E9%A1%A7%E5%95%8F+%7C+Headhunter;%F0%9F%8F%B9+%E4%B8%BB%E5%8B%95%E5%B0%8B%E8%A8%AA%EF%BC%8C%E7%B2%BE%E6%BA%96%E5%AA%92%E5%90%88%E9%A0%82%E5%B0%96%E4%BA%BA%E6%89%8D;%F0%9F%92%BC+If+you+see+this%2C+I+might+be+looking+for+you)](https://step1ne.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=59BBE5&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%8E%AF+%E7%8D%B5%E9%A0%AD%E9%A1%A7%E5%95%8F+%7C+Headhunter;%F0%9F%8F%B9+%E4%B8%BB%E5%8B%95%E5%B0%8B%E8%A8%AA%EF%BC%8C%E7%B2%BE%E6%BA%96%E5%AA%92%E5%90%88%E9%A0%82%E5%B0%96%E4%BA%BA%E6%89%8D;%F0%9F%92%BC+If+you+see+this%2C+I+might+be+looking+for+you)](https://step1ne.com)
 
 <br>
 
